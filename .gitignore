@@ -1,0 +1,17 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+.idea/
+.vscode/
+.DS_Store
+*.xcworkspace
+*.xcodeproj
+*.sln
+*.suo
+*.log
+*.bak
+*.user
+*.VC.db
